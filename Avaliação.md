@@ -1,6 +1,6 @@
 Os resultados da aprendizagem são avaliados individualmente nas seguintes componentes: teste [T] + trabalhos práticos [P].
 
-A nota final será a melhor classificação obtida numa das seguintes fórmulas: 
+A nota final será a melhor classificação obtida através da seguinte fórmula: 
 
 * 40% [T] + 60% [P]
 

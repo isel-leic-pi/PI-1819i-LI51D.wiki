@@ -10,7 +10,7 @@ _11-09-2018 08:00 - 1h 30m G.2.09_
 * Apresentação da disciplina de Programação na Internet -- PI
 * Regras de avaliação
 * Bibliografia
-* Documentação suplementar: nodeschool.io e github.com/maxogden/art-of-node
+* Documentação suplementar: [nodeschool.io](https://nodeschool.io/) e [github.com/maxogden/art-of-node](https://github.com/maxogden/art-of-node)
 
 ---
 * Evolução histórica de PI e crescendo da importância do Javascript. Evolução da tecnologia de servidor até ao **Node.Js**.
@@ -30,3 +30,4 @@ _11-09-2018 08:00 - 1h 30m G.2.09_
 * [TPC 01](TPC#tpc-01)
 
 ----
+
