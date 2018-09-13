@@ -4,7 +4,7 @@
 ---
 
 ## <a name="aula-01">Aula 01 - Apresentação</a>
-_11-09-2018 08:00 - 1h 30m G.2.09_
+_11-09-2018 08:00 - 3h00m G.2.09_
 
 **Sumário**
 * Apresentação da disciplina de Programação na Internet -- PI
@@ -30,4 +30,20 @@ _11-09-2018 08:00 - 1h 30m G.2.09_
 * [TPC 01](TPC#tpc-01)
 
 ----
+## <a name="aula-01">Aula 02 - Intro; Scopes</a>
+_13-09-2018 11:00 - 1h 30m G.2.08_
+
+* Standard de uma linguagem de script. ECMA – 262
+* Evolução histórica do Javascript desde o seu aparecimento em 1995 com o objectivo inicial de uma linguagem de scripting para o browser, até à versão EcmaScript 6
+* Análise das características da linguagem de programação Javascript como: dinâmica, untyped, e interpretada.
+
+* Ambiente de desenvolvimento:
+
+* Modo use strict
+* ESLint -- Javascript linter
+* Editor e.g. Visual Code, Notepad, InteliJ, etc.
+* let e const – variáveis que NÃO podem ser usadas fora do bloco em que foram declaradas. Temporal Dead Zone
+* var - scope da função onde é declarada. Recomendação de NÃO usar.
+* Código das aulas no [Github da turma](https://github.com/isel-leic-pi/PI-1819i-LI51D)
+
 
