@@ -1,6 +1,7 @@
 **Aulas**
 * [Aula 01 - Apresentação](#aula-01)
 * [Aula 02 - Introduçao; Scopes](#aula-02)
+* [Aula 03 - Scopes, Tipos e Funções](#aula-03)
 
 ---
 
@@ -21,7 +22,7 @@ _11-09-2018 (08:00/11h00 - G.2.09)_
 * **V8** como um **Ambiente Virtual de Execução** com as mesmas características de outros ambientes como JVM, ou CLR.
 * Os componentes são distribuídos em código fonte JavaScript, podendo o JavaScript ter também uma perspectiva de linguagem intermédia como target de compiladores de linguagens como o Scala, Clojure, entre outras.
 * O ambiente Node.js concilia a **máquina virtual V8 + modelo de distribuição e reutilização de componentes** -- **NPM** package manager
-
+---
 **Recursos**
 
 * [Node.js](https://nodejs.org/)
@@ -39,16 +40,51 @@ _13-09-2018 (11:00/12h30 - G.2.08)_
 * Análise das características da linguagem de programação Javascript como: dinâmica, funcional, untyped, e interpretada.
 * let e const – variáveis que NÃO podem ser usadas fora do bloco em que foram declaradas. Temporal Dead Zone
 * var - scope da função onde é declarada. Recomendação de NÃO usar.
-
-* Ambiente de desenvolvimento:
-   * Editor e.g. Visual Code, Notepad, InteliJ, etc.
-   * Modo use strict
-   * ESLint -- Javascript linter
-
+---
 **Recursos**
 * [devdocs.io](http://devdocs.io/) - Documantação sobre as diversas tecnologias tratadas na UC
 * [ECMA-262](https://www.ecma-international.org/publications/files/ECMA-ST/Ecma-262.pdf) - Especificação/norma da linguagem JavaScript (aka. ECMAScript)
 * [TPC 02](TPC#tpc-02)
 
+---
+
+## <a name="aula-03">Aula 03 - Scopes, Tipos e Funções</a>
+_18-09-2018 (08:00/11h00 - G.2.09)_
+
+* Ambiente de desenvolvimento:
+   * Editor e.g. Visual Code, Notepad++, InteliJ, etc.
+   * Modo use strict
+   * **ESLint** -- Javascript linter
+* Scopes:
+   * `let` e `const` – variáveis que **NÃO** podem ser usadas fora do bloco em que foram declaradas. _Temporal Dead Zone_
+   * `var` - scope da função onde é declarada. Recomendação de **NÃO** usar.   
+* Sistema de tipos EcmaScript edição 6: `Object` e **Primitivos** (todos os outros que não são `Object`)
+* Tipos Primitivos: `Undefined`, `Null`, `Boolean`, `Number`, `String`.
+* operador `typeof` e `instanceof`
+* Objetos
+  * Um **objeto** em JavaScript é um contentor de pares nome-valor!
+  * **Objecto Literal**: `{ prop1: valor1, prop: valor2, …}`
+  * **propriedades** são membros de um objecto que armazenam valores.
+  **Objeto
 
 
+* Uma propriedade que armazena uma função é um **método**
+
+Introspecção sobre objectos em Javascript  (comparação com Reflexão via .Net ou Java):
+
+   * Enumeração sobre nomes das propriedades  de um objecto – `for(var key in objRef)`
+   * Aceder a uma **propriedade** com nome dado por uma expressão: `obj[exp]`
+   * Chamar um método com nome dado por uma expressão: `obj[exp]()`
+
+***
+
+* **Funções**
+  * São **first-class objects** -- as funções têm todas funcionalidades que tem qualquer outro objecto JavaScript:
+    * Podem ser atribuídas a variáveis
+    * Podem ser passadas por parâmetro
+    * Podem ter propriedades definidas pelo programador (campos ou métodos)
+
+  * Têm uma capacidade adicional sobre os objectos que é poderem ser **invocadas**.
+---
+**Recursos**
+* [strict mode](http://devdocs.io/javascript/strict_mode) 
