@@ -2,6 +2,7 @@
 * [Aula 01 - Apresentação](#aula-01)
 * [Aula 02 - Introduçao; Scopes](#aula-02)
 * [Aula 03 - Scopes, Tipos e Funções](#aula-03)
+* [Aula 04 - Funções: Declaração, definição e argumentos](#aula-04)
 
 ---
 
@@ -88,3 +89,23 @@ Introspecção sobre objectos em Javascript  (comparação com Reflexão via .Ne
 ---
 **Recursos**
 * [strict mode](http://devdocs.io/javascript/strict_mode) 
+
+---
+## <a name="aula-04">Aula 04 - Funções: Declaração, definição e argumentos</a>
+_20-09-2018 (11:00/12h30 - G.2.08)_
+
+* As funções são declaradas como literais que criam um valor função. 3 formas:
+  * função sem nome - definição de função - e.g. `function () {}` (função anónima)
+  * função com nome - declaração de função - e.g. `function foo()` {}
+  * _arrow function_ e.g. `() => {}` (função anónima)
+* Uma função tem uma propriedade `name` que guarda o nome declarado na função.
+* Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
+* O nome da variável que refere uma função != da propriedade name dessa função
+* Todas as funções recebem dois parâmetros implícitos: `this` e `arguments`
+* arguments é uma colecção com o mesmo comportamento de _array_ mas sem os seus métodos.
+* O número de argumentos, não tem que coincidir com o número de parâmetros
+
+---
+
+**Recursos**
+[Eloquant JavaScript - Chapter 3: Functions](https://eloquentjavascript.net/03_functions.html)
