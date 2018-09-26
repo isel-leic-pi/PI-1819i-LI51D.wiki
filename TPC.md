@@ -6,5 +6,10 @@
 
 
 ## <a name="tpc-02">TPC 02</a> ##
-* Instalar e resolver os exercócios do workshop [learnyounode do nodeschool.io](https://github.com/workshopper/learnyounode)
+* Instalar e resolver os exercícios do workshop [learnyounode do nodeschool.io](https://github.com/workshopper/learnyounode)
+
+## <a name="tpc-03">TPC 03</a> ##
+* Instalar e resolver os exercícios do workshop [Planet Proto](https://github.com/sporto/planetproto)
+* Instalar e resolver os exercícios do workshop [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
+
 

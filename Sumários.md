@@ -3,6 +3,7 @@
 * [Aula 02 - Introduçao; Scopes](#aula-02)
 * [Aula 03 - Scopes, Tipos e Funções](#aula-03)
 * [Aula 04 - Funções: Declaração, definição e argumentos](#aula-04)
+* [Aula 05 - Funções: Invocação, `apply()`, `call()`, constructor e prototype](#aula-05)
 
 ---
 
@@ -102,10 +103,52 @@ _20-09-2018 (11:00/12h30 - G.2.08)_
 * Funções anónimas têm a propriedade `name` igual a _string_ vazia (`""`).
 * O nome da variável que refere uma função != da propriedade name dessa função
 * Todas as funções recebem dois parâmetros implícitos: `this` e `arguments`
-* arguments é uma colecção com o mesmo comportamento de _array_ mas sem os seus métodos.
+* `arguments` é uma colecção com o mesmo comportamento de _array_ mas sem os seus métodos
 * O número de argumentos, não tem que coincidir com o número de parâmetros
 
 ---
-
 **Recursos**
 [Eloquant JavaScript - Chapter 3: Functions](https://eloquentjavascript.net/03_functions.html)
+
+---
+
+## <a name="aula-05">Aula 05 - Funções: Invocação, `apply()`, `call()`, constructor e prototype</a>
+_25-09-2018 (08:00/11h00 - G.2.09)_
+
+* 4 formas de chamar uma função:
+  1. Como uma função -- this igual a undefined
+  1. Como um método -- this igual ao target e.g. `target.methodName()`
+  1. Como construtor -- this igual ao objecto criado e.g. `new funcName()`
+  1. com apply() ou call()
+
+* Função Construtora - Chamada realizada com o operador prefixo `new`
+     * O operador `new` altera o significado do `this` que refere o objecto criado;
+     * O construtor retorna implicitamente o novo objecto (`this`) a não ser que haja retorno explícito;
+     * Função Construtora --- tem uma propriedade explícita `prototype`.
+     *  Utilização de `Function::call()` para chamar um construtor "base"
+
+
+* _Prototypes_
+  * Objecto ––– `constructor` –––> função Construtora (código) ––– `prototype` –––> objecto Protótipo.
+  * O protótipo tem a semântica do padrão de desenho Prototype
+  * O protótipo serve de “modelo” à criação de novos objectos
+  * Cada objecto tem uma propriedade implícita que refere o seu protótipo.
+  * Exemplos de actualização do `prototype` e reflexo nos objectos com esse `prototype`
+  * __proto__ -- !!!!Não standard!!!!!!
+  * `Object.create(prototipo)` -- cria um novo objecto cujo protótipo é o parâmetro recebido
+  * `Object.setPrototypeOf()`
+  * `Object.getPrototypeOf()`
+  * _Properties Lookup_ (**o objecto tem precedência sobre o protótipo**)
+    * Primeiro procura no objecto uma propriedade com o nome igual
+    * Caso não encontre, então procura no prototype uma propriedade com esse nome
+prototype chain
+  * Sobreposição de propriedades e comportamento do _prototype chain_
+
+---
+**Recursos**
+* [Eloquant JavaScript - Chapter 6: The Secret Life of Objects](https://eloquentjavascript.net/06_object.html)
+* [TPC 03](TPC#tpc-03)
+
+
+
+
