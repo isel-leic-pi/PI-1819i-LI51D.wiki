@@ -6,6 +6,7 @@
 * [Aula 05 - Funções: Invocação, `apply()`, `call()`, constructor e prototype](#aula-05)
 * [Aula 06 - Arrays](#aula-06)
 * [Aula 07 - Node.js: Introdução](#aula-07)
+* [Aula 08 - Networking](#aula-08)
 
 ---
 
@@ -174,6 +175,7 @@ _27-09-2018 (11:00/12h30 - G.2.08)_
 ---
 
 ## <a name="aula-07">Aula 07 - Node.js: Introdução</a>
+_02-10-2018 (08:00/11h00 - G.2.09)_
 
 * Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 * **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre. 
@@ -213,12 +215,40 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 * [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
    * Capítulo 1 - How Node.js Applications Work
-   * Capítulo 2 - Programming for the Node.js Event Loop
-   * Capítulo 2 - Reading and Writing Files Asynchronously
+   * Capítulo 2 
+     * Programming for the Node.js Event Loop
+     * Reading and Writing Files Asynchronously
 
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/76494f6683732bbf6fa8a40e9e55a5070cfeb7c6)
 
+---
 
+## <a name="aula-08">Aula 08 - Networking</a>
+_04-10-2018 (11:00/12h30 - G.2.08)_
 
+* Serviços de Rede: 1) **ligam** _endpoints_ e 2) **transmitem** dados entre os endpoints.
+* Serviços Socket TCP, servidor - cliente:
+  * servidor - _bind_ num porto com número.
+  * clientes - _connect_ ao porto do servidor.
+  
+* _Networking_, modulo `require(‘net’)`
+* `server = require(‘net’).createServer(socket => void )`
+* `server.listen(port)` -- vincula o port especificado
+* `Socket` é do tipo `EventEmitter` e permite escutar nos eventos. e.g. `socket.on('close', () => void)`
+* Ex: servidor envia ao cliente notificações de:
+   * início de escuta sobre o ficheiro
+   * alterações sobre o ficheiro
+* Implementação do servidor e teste a partir de uma consola com **telnet**
 
+* Definição dos handlers dos eventos do servidor: `onNewConnection`, `onFileChanged` e `onConnectionClose`.
+* Captura de contexto nos handlers `onFileChanged` -- **Closure**.
+* Utilização de `bind()`.
+
+---
+
+**Recursos** 
+
+* [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  * Capítulo 3 - Listening for Socket Connections
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/1effd7cd24a018189c9fdaf3a80524b7383354e4)
 
