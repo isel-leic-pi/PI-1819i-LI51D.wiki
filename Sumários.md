@@ -5,6 +5,7 @@
 * [Aula 04 - Funções: Declaração, definição e argumentos](#aula-04)
 * [Aula 05 - Funções: Invocação, `apply()`, `call()`, constructor e prototype](#aula-05)
 * [Aula 06 - Arrays](#aula-06)
+* [Aula 07 - Node.js: Introdução](#aula-07)
 
 ---
 
@@ -90,7 +91,8 @@ Introspecção sobre objectos em Javascript  (comparação com Reflexão via .Ne
   * Têm uma capacidade adicional sobre os objectos que é poderem ser **invocadas**.
 ---
 **Recursos**
-* [strict mode](http://devdocs.io/javascript/strict_mode) 
+* [strict mode](http://devdocs.io/javascript/strict_mode)
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/53209f76c97d3ca52c84d156211dfc585fce652c)
 
 ---
 ## <a name="aula-04">Aula 04 - Funções: Declaração, definição e argumentos</a>
@@ -110,6 +112,8 @@ _20-09-2018 (11:00/12h30 - G.2.08)_
 ---
 **Recursos**
 [Eloquant JavaScript - Chapter 3: Functions](https://eloquentjavascript.net/03_functions.html)
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/3e0f6cf1e73eb231272f1c104f58a438fb8333b4)
+
 
 ---
 
@@ -149,6 +153,7 @@ prototype chain
 ---
 **Recursos**
 * [Eloquant JavaScript - Chapter 6: The Secret Life of Objects](https://eloquentjavascript.net/06_object.html)
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/51b80d7d11b7dddbd5232c48550587c20afb1b14)
 * [TPC 03](TPC#tpc-03)
 
 ## <a name="aula-06">Aula 06 - Arrays</a>
@@ -163,8 +168,55 @@ _27-09-2018 (11:00/12h30 - G.2.08)_
 
 ---
 **Recursos**
-* [Data Structures: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+* [Data Structures: Chapter 4: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/39535f26e9b46b151916be031c381c7ed4e6642a)
+
+---
+
+## <a name="aula-07">Aula 07 - Node.js: Introdução</a>
+
+* Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
+* **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre. 
+* _Felix Geisendörfer_: “everything runs in parallel except your code.”
+* Vários **callbacks** podem responder a um mesmo evento, **mas só um** é executado em cada instante – **sequencialmente**.
+* Os **callbacks NÃO são interrompidos por outros callbacks**, nem correm em paralelo com outros callbacks.
+* Do ponto de vista da linguagem JavaScript o Node.js oferece um ambiente _single-threaded_.
+* Todas as operações de I/O do Node.js podem ser executadas em paralelo e.g. ler ficheiros; pedidos HTTP,….
+* As operações de I/O usam técnicas **non-blocking**.
+
+---
+
+Distinção entre os modelos:
+* single-threaded com IO bloqueante
+* _multi-threaded_ 
+* single-threaded com IO não-bloqueante assíncrono
+
+Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
+* Esquematização num diagrama de sequência que evidencia a diferença entre o modelo de chamada síncrono vs assíncrono.
+
+* Exemplo de bloqueio da thread principal Node.js
+---
+* Módulos em Node.js
+  * `require(‘nome’)` -- incorpora um módulo Node na forma de um objecto.
+  * **módulo** -- biblioteca Javascript que disponibiliza funcionalidades.
+  * `fs = require('fs')` -- módulo _file system_
+
+* `process.argv` - _arguments vector_ -- argumentos da linha de comando.
+* **template strings** -- suporte para _expression interpolation_ `=>` `${expression}`
+* **Idiomatic Node.js callback convention** -- `(err, data) => void`:
+  * Sucesso: `err` é `null` ou `undefined`
+  * Falha: `err` tem um objecto `Error`
+  
+---
+
+**Recursos** 
+
+* [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+   * Capítulo 1 - How Node.js Applications Work
+   * Capítulo 2 - Programming for the Node.js Event Loop
+   * Capítulo 2 - Reading and Writing Files Asynchronously
+
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/76494f6683732bbf6fa8a40e9e55a5070cfeb7c6)
 
 
 
