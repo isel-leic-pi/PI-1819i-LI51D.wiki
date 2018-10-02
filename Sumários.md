@@ -4,6 +4,7 @@
 * [Aula 03 - Scopes, Tipos e Funções](#aula-03)
 * [Aula 04 - Funções: Declaração, definição e argumentos](#aula-04)
 * [Aula 05 - Funções: Invocação, `apply()`, `call()`, constructor e prototype](#aula-05)
+* [Aula 06 - Arrays](#aula-06)
 
 ---
 
@@ -127,6 +128,7 @@ _25-09-2018 (08:00/11h00 - G.2.09)_
      * Função Construtora --- tem uma propriedade explícita `prototype`.
      *  Utilização de `Function::call()` para chamar um construtor "base"
 
+* Nas _arrow functions_ este comportamento altera-se: **o `this` de uma _arrow function_ é sempre o `this` que existia no momento da definição**. Sendo assim o `this` não muda dependendo da forma como a função é chamada
 
 * _Prototypes_
   * Objecto ––– `constructor` –––> função Construtora (código) ––– `prototype` –––> objecto Protótipo.
@@ -148,6 +150,22 @@ prototype chain
 **Recursos**
 * [Eloquant JavaScript - Chapter 6: The Secret Life of Objects](https://eloquentjavascript.net/06_object.html)
 * [TPC 03](TPC#tpc-03)
+
+## <a name="aula-06">Aula 06 - Arrays</a>
+_27-09-2018 (11:00/12h30 - G.2.08)_
+
+* Arrays literais: [“elem1”, , “elem2”] -- a posição 1 fica com o elemento undefined;
+* Crescem automaticamente, como List do Java ou .Net;
+* Não são tipificados;
+* Os elementos são obtidos por uma chave numérica, ou em string, tal como para as outras propriedades.
+* A principal diferença para os objectos é que têm uma propriedade length.
+* A maioria das funções par manipulação de _arrays_ estão no seu prototype. Exemplos de utilização: `filter`, `foreach`, `push`, `pop`, `map`
+
+---
+**Recursos**
+* [Data Structures: Objects and Arrays](https://eloquentjavascript.net/04_data.html)
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/39535f26e9b46b151916be031c381c7ed4e6642a)
+
 
 
 
