@@ -7,6 +7,7 @@
 * [Aula 06 - Arrays](#aula-06)
 * [Aula 07 - Node.js: Introdução](#aula-07)
 * [Aula 08 - Networking](#aula-08)
+* [Aula 09 - Networking - part 2](#aula-09)
 
 ---
 
@@ -252,3 +253,46 @@ _04-10-2018 (11:00/12h30 - G.2.08)_
   * Capítulo 3 - Listening for Socket Connections
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/1effd7cd24a018189c9fdaf3a80524b7383354e4)
 
+---
+
+## <a name="aula-09">Aula 09 - Networking - part 2</a>
+_09-10-2018 (08:00/11h00 - G.2.09)_
+
+***
+
+* Implementação de um protocolo baseado em JSON
+* `JSON.stringfy` e `JSON.parse`
+* Implementação do `tcp-client`
+* `client = require('net').connect(port) `
+* `client.on('error',  err => console.log('ERROR: ' + err.message))`
+* `client.on('data', data => { ... }`
+
+***
+
+* Limites dos **Eventos** `!=` Limites das **Mensagens**
+* Exemplo de erros: 
+  1. Evento `data` com 2 mensagens JSON
+  2. Mensagem JSON dividida em 2 ocorrências do Evento `data`.
+* Reestruturação do Cliente `file-watcher-client`: 
+  1. _Buffering incoming data_ (objecto `StreamJsonParser`)
+  2. _Handle each message_
+* `file-watcher-client` `<---- msg ---` `:LdjMessages` `<--- data ---` `:Socket`
+* Especificação do módulo `ldj-messages` que extende `EventEmitter`
+* `EventEmitter` - canal de eventos e gestão de _listeners_ desses eventos.
+* `EventEmitter` método `emit(eventName[, ...args])`
+* `Socket` `----|>` `Stream` `----|>` `EventEmitter`
+
+* Definição de um módulo en Node.js
+  * É exportado o que estiver em `module.exports``
+  * Esta propriedade é iniciada com um objeto vazio.
+  * Podem ser acrescentadas propriedades a esse objeto: Exº `module.exports.prop1 = ...`
+  * O objeto pode ser substituído por um novo: Exº `module.exports = ...`
+  * É comim módulos retornarem um objeto função: Exº `module.exports = function() { }`
+
+---
+
+**Recursos** 
+
+* [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  * Capítulo 3 - Extending Core Classes in Custom Modules
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/d481047122ebdd2b70e95e90a09edf22b0739a57)
