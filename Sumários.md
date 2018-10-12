@@ -8,6 +8,7 @@
 * [Aula 07 - Node.js: Introdução](#aula-07)
 * [Aula 08 - Networking](#aula-08)
 * [Aula 09 - Networking - part 2](#aula-09)
+* [Aula 10 -  Npm e Tests](#aula-10)
 
 ---
 
@@ -296,3 +297,40 @@ _09-10-2018 (08:00/11h00 - G.2.09)_
 * [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
   * Capítulo 3 - Extending Core Classes in Custom Modules
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/d481047122ebdd2b70e95e90a09edf22b0739a57)
+
+
+## <a name="aula-10">Aula 10 - Npm e Tests</a>
+_11-10-2018 (11:00/12h30 - G.2.08)_
+
+* Node Package Manager (`npm`)
+  * É constituido por 3 componentes
+    * [website](https://npmjs.com/)
+    * [Command Line Interface (CLI)](https://docs.npmjs.com/cli/npm)
+    * [Registry](https://docs.npmjs.com/misc/registry)
+  * npm CLI
+    * `npm init`- Cria um ficheiro package.json 
+    * `npm install mocha --save-dev --save-exact` - instala o módulo `mocha` como dependencia de desencolvimento e grava a versão exata.
+
+* Mocha
+  * _Framework_ de testes para JavaScript, que pode ser executa em Node.js ou no _browser_ 
+
+  * Os ficheiros com testes são designados de **_spec files_**
+  * Um conjunto de testes (_suite_) é definido pela função `describe`
+  * Cada teste é definido pela função `it`
+  * Execução dos testes: `./node_modules/.bin/mocha` - Executa todas as _specs_ na pasta `test`
+---
+
+**Recursos** 
+
+* [npm documentation](https://docs.npmjs.com/)
+* [Mocha](https://mochajs.org/)
+
+* [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  * Capítulo 3 - Developing Unit Tests with Mocha
+* Código da aula
+  * [Commmit1](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/fe8cb5a3c60feeb39f6ea829bce6a3234ac88cf4)
+  * [Commmit2](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/604dcc823cc81bc796d143d3784dcc898cdf4522)
+  * [Commmit3](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/0daeabdacad44de368c037cdffcb23bf36771b2a)
+* [TPC 04](TPC#tpc-04)
+
+

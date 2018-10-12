@@ -12,4 +12,8 @@
 * Instalar e resolver os exercícios do workshop [Planet Proto](https://github.com/sporto/planetproto)
 * Instalar e resolver os exercícios do workshop [Functional Javascript](https://github.com/timoxley/functional-javascript-workshop)
 
+## <a name="tpc-04">TPC 04</a> ##
+* Utilizando a _framework_ [Mocha](https://mochajs.org/), adicione mais testes unitátrios que verificam o correto comportamento dos aspetos relevantes de _File Watcher Service_.
+* Adicionar suporte para o cliente definir os ficheiros que pretende receber notificações de alteração. Desencolva os respetivos testes unitários que comprovam o correto funcionamento desta funcionalidade.
+
 
