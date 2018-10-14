@@ -1,14 +1,14 @@
 **Aulas**
-* [Aula 01 - Apresentação](#aula-01)
-* [Aula 02 - Introduçao; Scopes](#aula-02)
-* [Aula 03 - Scopes, Tipos e Funções](#aula-03)
-* [Aula 04 - Funções: Declaração, definição e argumentos](#aula-04)
-* [Aula 05 - Funções: Invocação, `apply()`, `call()`, constructor e prototype](#aula-05)
-* [Aula 06 - Arrays](#aula-06)
-* [Aula 07 - Node.js: Introdução](#aula-07)
-* [Aula 08 - Networking](#aula-08)
-* [Aula 09 - Networking - part 2](#aula-09)
-* [Aula 10 -  Npm e Tests](#aula-10)
+* [Aula 01 (11-09-2018) - Apresentação](#aula-01)
+* [Aula 02 (13-09-2018) - Introduçao; Scopes](#aula-02)
+* [Aula 03 (18-09-2018) - Scopes, Tipos e Funções](#aula-03)
+* [Aula 04 (20-09-2018) - Funções: Declaração, definição e argumentos](#aula-04)
+* [Aula 05 (25-09-2018) - Funções: Invocação, `apply()`, `call()`, constructor e prototype](#aula-05)
+* [Aula 06 (27-09-2018) - Arrays](#aula-06)
+* [Aula 07 (02-10-2018) - Node.js: Introdução](#aula-07)
+* [Aula 08 (04-10-2018) - Networking](#aula-08)
+* [Aula 09 (09-10-2018) - Networking - part 2](#aula-09)
+* [Aula 10 (11-10-2018) -  Npm e Tests com Mocha](#aula-10)
 
 ---
 
@@ -299,7 +299,7 @@ _09-10-2018 (08:00/11h00 - G.2.09)_
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/d481047122ebdd2b70e95e90a09edf22b0739a57)
 
 
-## <a name="aula-10">Aula 10 - Npm e Tests</a>
+## <a name="aula-10">Aula 10 - Npm e Tests com Mocha</a>
 _11-10-2018 (11:00/12h30 - G.2.08)_
 
 * Node Package Manager (`npm`)
@@ -324,7 +324,6 @@ _11-10-2018 (11:00/12h30 - G.2.08)_
 
 * [npm documentation](https://docs.npmjs.com/)
 * [Mocha](https://mochajs.org/)
-
 * [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
   * Capítulo 3 - Developing Unit Tests with Mocha
 * Código da aula
