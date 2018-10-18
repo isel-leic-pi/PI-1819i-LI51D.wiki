@@ -8,7 +8,9 @@
 * [Aula 07 (02-10-2018) - Node.js: Introdução](#aula-07)
 * [Aula 08 (04-10-2018) - Networking](#aula-08)
 * [Aula 09 (09-10-2018) - Networking - part 2](#aula-09)
-* [Aula 10 (11-10-2018) -  Npm e Tests com Mocha](#aula-10)
+* [Aula 10 (11-10-2018) - Npm e Tests com Mocha](#aula-10)
+* [Aula 11 (18-10-2018) - Comandos e repositório de dados. Web: Uri](#aula-11)
+
 
 ---
 
@@ -259,7 +261,6 @@ _04-10-2018 (11:00/12h30 - G.2.08)_
 ## <a name="aula-09">Aula 09 - Networking - part 2</a>
 _09-10-2018 (08:00/11h00 - G.2.09)_
 
-***
 
 * Implementação de um protocolo baseado em JSON
 * `JSON.stringfy` e `JSON.parse`
@@ -331,5 +332,44 @@ _11-10-2018 (11:00/12h30 - G.2.08)_
   * [Commmit2](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/604dcc823cc81bc796d143d3784dcc898cdf4522)
   * [Commmit3](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/0daeabdacad44de368c037cdffcb23bf36771b2a)
 * [TPC 04](TPC#tpc-04)
+
+---
+## <a name="aula-11">Aula 11 - Comandos e repositório de dados. Web: Uri</a>
+_16-10-2018 (08:00/11h00 - G.2.09)_
+
+* Implementação de uma aplicação em Node.js que executa comandos através da interpretação dos argumentos da linha de comando, utilizando o módulo `Commander`
+
+* _World Wide Web_
+  * Perspectiva Histórica
+  * Princípios da _World Wide Web_
+    * Identificação - URI
+    * Interação - HTTP
+    * Formatos - HTML, Json, Texto, etc.
+
+* URI (Uniform Resource Identifier) - Identificador único de um recurso
+  * URN (Uniform Resource Name) - Identifica o recurso por nome
+  * URL ( Uniform Resource Locator) - Identifica o recurso indicando a forma de acesso e a sua localização 
+
+* URL 
+  * Sintaxe:
+
+  ```
+  URI = scheme:[//[userinfo@]host[:port]]path[?query][#fragment]
+  ```
+---
+
+**Recursos** 
+
+* [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  * Capítulo 6 - Commanding Databases 
+    * Introducing Elasticsearch
+    * Creating a Command-Line Program in Node.js
+with Commander
+* [Módulo Commander](https://www.npmjs.com/package/commander)
+* [Information Management: A Proposal](https://www.w3.org/History/1989/proposal.html)
+* [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
+* [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)
+* [URL](https://en.wikipedia.org/wiki/URL)
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/7cd2bc3d763ebd5d3a7235d39e316c9fc375e850)
 
 
