@@ -12,6 +12,7 @@
 * [Aula 11 (16-10-2018) - Comandos e repositório de dados. Web: Uri](#aula-11)
 * [Aula 12 (18-10-2018) - Protocolo HTTP](#aula-12)
 * [Aula 13 (23-10-2018) - HTTP e ElasticSearch](#aula-13)
+* [Aula 14 (25-10-2018) - Aula prática - Laboratório 1](#aula-14)
 
 ---
 
@@ -470,5 +471,15 @@ _23-10-2018 (08:00/11h00 - G.2.09)_
 > curl -X POST --data "@task2.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task
 ```
 
+---
+
+## <a name="aula-14">Aula 14 - Aula prática</a>
+_18-10-2018 (11:00/12h30 - G.2.08)_
+
+Aula prática
+
+**Recursos**
+
+** [Guião para o laboratório 1](Laboratórios#lab-01)
 
 
