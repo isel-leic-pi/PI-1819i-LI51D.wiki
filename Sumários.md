@@ -9,7 +9,8 @@
 * [Aula 08 (04-10-2018) - Networking](#aula-08)
 * [Aula 09 (09-10-2018) - Networking - part 2](#aula-09)
 * [Aula 10 (11-10-2018) - Npm e Tests com Mocha](#aula-10)
-* [Aula 11 (18-10-2018) - Comandos e repositório de dados. Web: Uri](#aula-11)
+* [Aula 11 (16-10-2018) - Comandos e repositório de dados. Web: Uri](#aula-11)
+* [Aula 12 (18-10-2018) - Protocolo HTTP](#aula-12)
 
 
 ---
@@ -371,5 +372,48 @@ with Commander
 * [URI](https://en.wikipedia.org/wiki/Uniform_Resource_Identifier)
 * [URL](https://en.wikipedia.org/wiki/URL)
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/7cd2bc3d763ebd5d3a7235d39e316c9fc375e850)
+
+---
+## <a name="aula-12">Aula 12 - Protocolo HTTP</a>
+_18-10-2018 (11:00/12h30 - G.2.08)_
+
+* HTTP (_Hypertext Transfer Protocol_) 
+  * Características do HTTP: 
+    * nível aplicacional
+    * **_stateless_**
+    * pedido-resposta 
+    * o protocolo subjacente deve suportar entrega fiável – e.g. TCP.
+  * Sintaxe de um pedido e resposta HTTP:
+    `<Request Line>\r\n`
+    `[<HeaderFields>\r\n]+`
+
+    * `Request Line: <RequestMethod> <Uri> <HttpVersion>`
+      * RequestMethod: 'GET´| ´POST` | `PUT` | `DELETE`, ...
+      * Uri: Uri absoluto para o recurso ou apenas a componente da _path_ e seguintes
+      * HTTP/1.1
+    * HeaderFields: Pares <Name>: <Value> 
+      * Headers pedido: _Host_, _Accept_, etc
+      * Headers resposta: _Server_, _Set-Cookie_, _Cache-Control_
+      * Headers entidade (podem ser usados nos pedidos e respostas): _Content-Type_, _Content-Length_, _Content_Encoding_
+
+
+  * **Schemes**, e.g. _scheme_ `http://`--DNS e protocolo http
+  * Pedidos e resposta HTTP via _telnet_:
+```
+> set crlf
+> open www.example.com 80
+> PRES ENTER
+> GET / HTTP/1.1
+> Host: www.example.com
+> duas vezes CRLF
+```
+* Demonstração de pedidos e resposta HTTP via _curl_ e _browser_;
+* Gamas de códigos de estado HTTP: 100, 200, 300, 400 e 500.
+* HTTP status code `200 ok` e `201 Created`.
+* Parâmetros em _query-string_
+* **URIs**, **recursos** e sua **representação**. 
+* Exemplo do mesmo *recurso* com duas representações XML ou json:
+  * [api.worldweatheronline.com/past-weather.ashx?format=xml](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=xml&key=2b47b86dfc2a4212b9f95738181610)
+  * [api.worldweatheronline.com/past-weather.ashx?format=json](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=json&key=2b47b86dfc2a4212b9f95738181610)
 
 
