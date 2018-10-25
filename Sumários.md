@@ -11,7 +11,7 @@
 * [Aula 10 (11-10-2018) - Npm e Tests com Mocha](#aula-10)
 * [Aula 11 (16-10-2018) - Comandos e repositório de dados. Web: Uri](#aula-11)
 * [Aula 12 (18-10-2018) - Protocolo HTTP](#aula-12)
-
+* [Aula 13 (23-10-2018) - HTTP e ElasticSearch](#aula-13)
 
 ---
 
@@ -415,5 +415,60 @@ _18-10-2018 (11:00/12h30 - G.2.08)_
 * Exemplo do mesmo *recurso* com duas representações XML ou json:
   * [api.worldweatheronline.com/past-weather.ashx?format=xml](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=xml&key=2b47b86dfc2a4212b9f95738181610)
   * [api.worldweatheronline.com/past-weather.ashx?format=json](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=json&key=2b47b86dfc2a4212b9f95738181610)
+
+-----
+## <a name="aula-13">Aula 13 - HTTP e ElasticSearch</a>
+_23-10-2018 (08:00/11h00 - G.2.09)_
+
+* RESTFull - baseado em HTTP + recursos identificados por URI
+  * HTTP GET - retorna um recurso
+  * HTTP PUT - criar/actualiza um recurso identificado por um URI
+  * HTTP DELETE - remove um recurso
+  * HTTP POST - quando o URI não é conhecido
+
+* Definição dos métodos HTTP:
+
+|Método   | Seguro   | Idempotente  |   
+|---------|----------|--------------|
+| GET     |    X     |   X          |
+| PUT     |          |   X          |
+| DELETE  |          |   X          |
+| POST    |          |              |
+
+
+* DEfinição de API REST para aplicação de gestão de notas
+
+
+|Método   | Uri          | Descrição               | Exemplo      
+|---------|--------------|-------------------------|----------------
+|  GET    | /notes       |   Listar notas          | GET /notes
+|  GET    | /notes/:id   |   Detalhes de uma nota  | GET /notes/1       
+|  DELETE | /notes/:id   |   Apagar uma nota       | DELETE /notes/1
+|  PUT    | /notes/:id   |   Atualizar uma nota    | PUT /notes/1
+|  POST   | /notes       |   Criar uma nota        | POST /notes
+
+
+* ElasticSearch - _schema-free_ + RESTful + NoSQL
+* ElasticSearch - Armazena e indexa documentos JSON via HTTP
+* _run_: `> elasticsearch`
+* RESTFull API
+* Elastic - Recursos = Documentos JSON
+* Documentos JSON URI = `elastic host``/``indice``/``type`
+   * `curl http://localhost:9200/_cat` -- informação do cluster
+   * `curl http://localhost:9200/_cat/indices` -- listar índices
+   * `curl http://localhost:9200/_all` -- detalhes de todos os índice
+   * `curl http://localhost:9200/notes` -- detalhes de um índice, e.g. `notes`
+   * `curl http://localhost:9200/notes/_search` -- listar documentos de um índice, e.g. `notes`
+   * `curl http://localhost:9200/notes/note/pg1001` -- detalhes de um documento com `_id` = `pg1001` e `type` = `note`
+* Manipular: 
+   * `curl -X PUT http://localhost:9200/notes` -- Criar um índice, e.g. `notes`
+   * `curl -X DELETE http://localhost:9200/notes/book/pg1001` -- Apagar o documento com `_id` = `pg1001`
+   * `curl -X POST` versus `PUT` para criar um documento com o conteúdo do ficheiro `The-Art-of-War.json`.
+
+```
+> curl -X PUT --data "@task1.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task/t01
+> curl -X POST --data "@task2.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task
+```
+
 
 
