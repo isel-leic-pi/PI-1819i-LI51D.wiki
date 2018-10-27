@@ -4,12 +4,12 @@
 
 | Dia da semana | Horas         | Sala       |
 |:-------------:|:-------------:| ---------: |
-| 3ª            | 08h00-11h00   | G.2.09/LS2 |
+| 3ª            | 08h00-11h00   | LH3        |
 | 5ª            | 11h00-12h30   | G.2.08     |
                                             
 
 ## Páginas da Unidade Curricular
-* [Noticias](Noticias)
+* [Notícias](Notícias)
 * [Sumários](Sumários)
 * [Avaliação](Avaliação)
 * [Bibliografia](Bibliografia)
