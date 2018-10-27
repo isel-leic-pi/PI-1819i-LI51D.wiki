@@ -11,6 +11,7 @@
 ## Páginas da Unidade Curricular
 * [Notícias](Notícias)
 * [Sumários](Sumários)
+* [Trabalhos](Trabalhos)
 * [Avaliação](Avaliação)
 * [Bibliografia](Bibliografia)
 * Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
