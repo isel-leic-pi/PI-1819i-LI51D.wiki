@@ -1,7 +1,7 @@
 
 <a name="lab-01">#Laboratório 1</a>
 
-A implementação do trabalho do Laboratório 3 deve ser entregue no Github no repositório privado do grupo na organização isel-leic-pi. Nesse repositório devem colocar toda a implementação numa directoria com o nome lab3, pelo que o ficheiro `task-service.js` deve ficar localizado no seguinte path: `lab3/lib/task-service.js`.
+A implementação do trabalho do Laboratório 1 deve ser entregue no Github no repositório privado do grupo na organização isel-leic-pi. Nesse repositório devem colocar toda a implementação numa directoria com o nome lab1, pelo que o ficheiro `task-service.js` deve ficar localizado no seguinte path: `lab/lib/task-service.js`.
 
 Devem ainda criar a tag `lab3` referente a esta entrega. **Apenas serão considerados entregues os trabalhos que cumpram estes requisitos**.
 

@@ -1,15 +1,18 @@
 # Notícias da turma LI51D de PI
 
 1. [Trabalho - Parte 1 (27/10/2018)](#noticia#01)
-1. [Criação de grupos no Github (27/10/2018)](#noticia#02)
+1. [Criação de grupos no Moodle e no Github (27/10/2018)](#noticia#02)
 
 
 ---
 
-## <a name="noticia-02">Criação de grupos do Github</a>
+## <a name="noticia-02">Criação de grupos no Moodle e no Github</a>
 <small>_27/10/2018_</small>
+<small>update _29/10/2018_</small>
 
-Para a criação dos repositório no Github para cada um dos grupos, editem a [página de _Wiki_ no Moodle](https://1819.moodle.isel.pt/mod/wiki/view.php?id=68942), seguindo as instruções que nela constam. 
+Para a criação dos grupos e dos respetivos repositórios no Github:
+ * Na [página de gestão de grupos](https://1819.moodle.isel.pt/mod/moodecgrpmanagement/view.php?id=68941) do Moodle, criar o Grupo e associar-lhe os respetivos alunos, .
+ * Editar a [página de _Wiki_ no Moodle](https://1819.moodle.isel.pt/mod/wiki/view.php?id=68942), seguindo as instruções que nela constam. 
 
 ---
 
