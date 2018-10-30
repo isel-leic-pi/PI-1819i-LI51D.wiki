@@ -13,6 +13,7 @@
 * [Aula 12 (18-10-2018) - Protocolo HTTP](#aula-12)
 * [Aula 13 (23-10-2018) - HTTP e ElasticSearch](#aula-13)
 * [Aula 14 (25-10-2018) - Aula prática - Laboratório 1](#aula-14)
+* [Aula 15 (30-10-2018) - Aula 15 - Aula prática: Trabalho - Parte 1](#aula-15)
 
 ---
 
@@ -426,7 +427,7 @@ _18-10-2018 (11:00/12h30 - G.2.08)_
 
 -----
 ## <a name="aula-13">Aula 13 - HTTP e ElasticSearch</a>
-_23-10-2018 (08:00/11h00 - G.2.09)_
+_23-10-2018 (08:00/11h00 - LH3)_
 
 * RESTFull API - baseada em HTTP + recursos identificados por URI
   * HTTP GET - retorna um recurso
@@ -502,10 +503,37 @@ _23-10-2018 (08:00/11h00 - G.2.09)_
 ## <a name="aula-14">Aula 14 - Aula prática</a>
 _25-10-2018 (11:00/12h30 - G.2.08)_
 
-Aula prática
+* Aula prática
+
+---
 
 **Recursos**
 
-*[Guião para o laboratório 1](Laboratórios#lab-01)
+* [Guião para o laboratório 1](Laboratórios#lab-01)
+
+---
+## <a name="aula-15">Aula 15 - Aula prática: Trabalho - Parte 1</a>
+_30-10-2018 (08:00/11h00 - LH3)_
 
 
+* Aula prática de apoio à realização da 1ª parte do trabalho prático
+* Guião para a aula:
+  1. Ler [notícia 2](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/Not%C3%ADcias#noticia#02) e realizar o que aí está descrito.
+  1. Implementar o ponto 1 definido no enunciado e apresntar a solução ao docente, antes de iniciar qualquer implementação
+  1. Criar uma coleção no Postman com o nome Foca
+     1. Adicionar a essa colação um pedido para cada uma das rotas definidas em 1 (neste momento não será possível realizar estes pedidos, mas ficam já definidos e guradados na coleção Foca).
+  1. Criar a estrutura do projeto com os seguintes ficheiros:
+     * `package.json`
+     * `foca-server.js`
+     * `web-api/foca-web-api.js`
+     * `services/foca-service.js`
+     * `data/football-data.js`
+     * `data/foca-db.js`
+     * `tests/foca-web-api-tests.js`
+     * `tests/foca-service-tests.js`
+
+---
+**Recursos**
+* [Trabalho prático - Parte 1](Trabalhos#parte1)
+ 
+---
