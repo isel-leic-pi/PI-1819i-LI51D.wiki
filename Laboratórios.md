@@ -1,17 +1,13 @@
 
 <a name="lab-01">#Laboratório 1</a>
 
-A implementação do trabalho do Laboratório 1 deve ser entregue no Github no repositório privado do grupo na organização isel-leic-pi. Nesse repositório devem colocar toda a implementação numa directoria com o nome lab1, pelo que o ficheiro `task-service.js` deve ficar localizado no seguinte path: `lab/lib/task-service.js`.
-
-Devem ainda criar a tag `lab3` referente a esta entrega. **Apenas serão considerados entregues os trabalhos que cumpram estes requisitos**.
-
 ## 0. Setup 
 
 1. Instalar o ElasticSearch (Requer JRE >= 8)
 
 2. Criar um shortcut para execução de `elasticsearch.bat` em modo **Administrator**. 
 
-3. Executar alguns dos comandos apresentados na [aula14](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/Sum%C3%A1rios#aula-13) para inserção de objectos `task` num índice `tasks/task`.
+3. Executar alguns dos comandos apresentados na [aula13](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/Sum%C3%A1rios#aula-13) para inserção de objectos `task` num índice `tasks/task`.
 
 **NOTA**: deve ter a variável de ambiente `JAVA_HOME` bem definida e a referir a directoria de instalação do JRE ou JDK com a mesma arquitectura da instalação do ElasticSearch. Ou seja, se instalou o ElasticSearch para 64 bits no Windows (localizado em `C:\Program Files`) então o `JAVA_HOME` deve referir uma directoria de instalação do JRE ou JDK com arquitectura a 64 bits, localizado em `C:\Program Files` e **NÃO** em `C:\Program Files (x86)`.
 

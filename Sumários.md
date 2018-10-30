@@ -417,11 +417,18 @@ _18-10-2018 (11:00/12h30 - G.2.08)_
   * [api.worldweatheronline.com/past-weather.ashx?format=xml](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=xml&key=2b47b86dfc2a4212b9f95738181610)
   * [api.worldweatheronline.com/past-weather.ashx?format=json](http://api.worldweatheronline.com/premium/v1/past-weather.ashx?q=37.017,-7.933&date=2018-04-01&enddate=2018-04-30&tp=24&format=json&key=2b47b86dfc2a4212b9f95738181610)
 
+---
+**Recursos**
+* [RFC 2616 - HTTP1.1](https://www.w3.org/Protocols/rfc2616/rfc2616.html)
+* HTTP @ Devdocs.io
+  * [HTTP home](http://devdocs.io/http/)
+  * [Protocolo HTTP Overview](http://devdocs.io/http/overview)
+
 -----
 ## <a name="aula-13">Aula 13 - HTTP e ElasticSearch</a>
 _23-10-2018 (08:00/11h00 - G.2.09)_
 
-* RESTFull - baseado em HTTP + recursos identificados por URI
+* RESTFull API - baseada em HTTP + recursos identificados por URI
   * HTTP GET - retorna um recurso
   * HTTP PUT - criar/actualiza um recurso identificado por um URI
   * HTTP DELETE - remove um recurso
@@ -437,7 +444,7 @@ _23-10-2018 (08:00/11h00 - G.2.09)_
 | POST    |          |              |
 
 
-* DEfinição de API REST para aplicação de gestão de notas
+* Definição de API REST para aplicação de gestão de notas
 
 
 |Método   | Uri          | Descrição               | Exemplo      
@@ -448,6 +455,8 @@ _23-10-2018 (08:00/11h00 - G.2.09)_
 |  PUT    | /notes/:id   |   Atualizar uma nota    | PUT /notes/1
 |  POST   | /notes       |   Criar uma nota        | POST /notes
 
+-----
+**ElasticSearch**
 
 * ElasticSearch - _schema-free_ + RESTful + NoSQL
 * ElasticSearch - Armazena e indexa documentos JSON via HTTP
@@ -463,23 +472,40 @@ _23-10-2018 (08:00/11h00 - G.2.09)_
    * `curl http://localhost:9200/notes/note/pg1001` -- detalhes de um documento com `_id` = `pg1001` e `type` = `note`
 * Manipular: 
    * `curl -X PUT http://localhost:9200/notes` -- Criar um índice, e.g. `notes`
-   * `curl -X DELETE http://localhost:9200/notes/book/pg1001` -- Apagar o documento com `_id` = `pg1001`
+   * `curl -X DELETE http://localhost:9200/notes/note/n001` -- Apagar o documento com `_id` = `n001`
    * `curl -X POST` versus `PUT` para criar um documento com o conteúdo do ficheiro `The-Art-of-War.json`.
 
 ```
-> curl -X PUT --data "@task1.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task/t01
-> curl -X POST --data "@task2.json" -H "Content-Type: application/json" http://localhost:9200/tasks/task
+> curl -X PUT --data "@note1.json" -H "Content-Type: application/json" http://localhost:9200/notes/note/n01
+> curl -X POST --data "@note2.json" -H "Content-Type: application/json" http://localhost:9200/notes/note
 ```
+* Postman
+  * Criação de coleções de pedidos
+  * Definição de variáveis em _environments_
+
+---
+**Recursos**
+
+* [Http Method Definition](https://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html)
+* [REST](https://en.wikipedia.org/wiki/Representational_state_transfer)
+* ElasticSearch
+  * [Principais Conceitos](https://www.elastic.co/guide/en/elasticsearch/reference/current/_basic_concepts.html)
+  * [API Documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/docs.html)
+* Postman 
+  * [Postman site](https://www.getpostman.com/)
+  * [Coleção ElasticSearch](Docs/ElasticSearch.postman_collection.json) - Formato para importação no Postman
+  * [Environment ElasticSearch](Docs/ElasticSearch-Localhost.postman_environment.json) - Formato para importação no Postman
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/48d89f7b92b2ad4b1e7306ffab3905df9b29febd)
 
 ---
 
 ## <a name="aula-14">Aula 14 - Aula prática</a>
-_18-10-2018 (11:00/12h30 - G.2.08)_
+_25-10-2018 (11:00/12h30 - G.2.08)_
 
 Aula prática
 
 **Recursos**
 
-** [Guião para o laboratório 1](Laboratórios#lab-01)
+*[Guião para o laboratório 1](Laboratórios#lab-01)
 
 
