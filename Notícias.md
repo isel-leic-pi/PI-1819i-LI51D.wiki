@@ -1,16 +1,17 @@
 # Notícias da turma LI51D de PI
 
-1. [Trabalho - Parte 1 (27/10/2018)](#noticia#01)
-1. [Criação de grupos no Moodle e no Github (27/10/2018)](#noticia#02)
-1. [Criação repositórios no Github (31/10/2018)](#noticia#03)
+1. [Trabalho - Parte 1 (27/10/2018)](#noticia-01)
+1. [Criação de grupos no Moodle e no Github (27/10/2018)](#noticia-02)
+1. [Criação repositórios no Github (31/10/2018)](#noticia-03)
+2. [Alterações ao enunciado da Parte 1 do trabalho prático (06/11/2018)](#noticia-04)
 
 ---
-## <a name="noticia-03">Criação repositórios no Github</a>
-<small>_31/10/2018_</small>
 
-Já foram criados os repositórios no Github para todos os grupos com mais que um membro, que colocaram os users dos seus membros na [página de _Wiki_ no Moodle](https://1819.moodle.isel.pt/mod/wiki/view.php?id=68942). 
+## <a name="noticia-01">Trabalho - Parte 1</a>
 
-Os alunos devem confirmar que receberam um mail (na _mailbox_ do _mail_ configurado no Github) com o convite para ser membro do repositório e, após aceitarem esse convite, que têm permissões para leitura e escrita no respetivo repositório. 
+<small>_27/10/2018_</small>
+
+Já está dispinível o [enunciado da parte 1 do trabalho prático](Trabalhos#parte1).
 
 ---
 
@@ -19,14 +20,23 @@ Os alunos devem confirmar que receberam um mail (na _mailbox_ do _mail_ configur
 <small>updated _29/10/2018_</small>
 
 Para a criação dos grupos e dos respetivos repositórios no Github:
- * Na [página de gestão de grupos](https://1819.moodle.isel.pt/mod/moodecgrpmanagement/view.php?id=68941) do Moodle, criar o Grupo e associar-lhe os respetivos alunos, .
- * Editar a [página de _Wiki_ no Moodle](https://1819.moodle.isel.pt/mod/wiki/view.php?id=68942), seguindo as instruções que nela constam. 
+
+* Na [página de gestão de grupos](https://1819.moodle.isel.pt/mod/moodecgrpmanagement/view.php?id=68941) do Moodle, criar o Grupo e associar-lhe os respetivos alunos, .
+* Editar a [página de _Wiki_ no Moodle](https://1819.moodle.isel.pt/mod/wiki/view.php?id=68942), seguindo as instruções que nela constam. 
 
 ---
 
-## <a name="noticia-01">Trabalho - Parte 1</a>
-<small>_27/10/2018_</small>
+## <a name="noticia-03">Criação repositórios no Github</a>
+<small>_31/10/2018_</small>
 
+Já foram criados os repositórios no Github para todos os grupos com mais que um membro, que colocaram os users dos seus membros na [página de _Wiki_ no Moodle](https://1819.moodle.isel.pt/mod/wiki/view.php?id=68942). 
 
-Já está dispinível o [enunciado da parte 1 do trabalho prático](Trabalhos#parte1).
+Os alunos devem confirmar que receberam um mail (na _mailbox_ do _mail_ configurado no Github) com o convite para ser membro do repositório e, após aceitarem esse convite, que têm permissões para leitura e escrita no respetivo repositório.
 
+---
+
+## <a name="noticia-04">Alterações ao enunciado da Parte 1 do trabalho prático</a>
+<small>_06/11/2018_</small>
+
+E enunciado da [parte 1](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1
+) do trabalho prático teve [alteraçoes](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1/_compare/0900100eab410414f926c9cbe2ac9745e517f546) aos seus requisitos.
