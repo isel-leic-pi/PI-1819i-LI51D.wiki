@@ -1,4 +1,5 @@
-**Aulas**
+# Aulas
+
 * [Aula 01 (11-09-2018) - Apresentação](#aula-01)
 * [Aula 02 (13-09-2018) - Introduçao; Scopes](#aula-02)
 * [Aula 03 (18-09-2018) - Scopes, Tipos e Funções](#aula-03)
@@ -13,7 +14,8 @@
 * [Aula 12 (18-10-2018) - Protocolo HTTP](#aula-12)
 * [Aula 13 (23-10-2018) - HTTP e ElasticSearch](#aula-13)
 * [Aula 14 (25-10-2018) - Aula prática - Laboratório 1](#aula-14)
-* [Aula 15 (30-10-2018) - Aula 15 - Aula prática: Trabalho - Parte 1](#aula-15)
+* [Aula 15 (30-10-2018) - Aula prática: Trabalho - Parte 1](#aula-15)
+* [Aula 16 (06-11-2018) - Aula prática: Trabalho - Parte 1](#aula-16)
 
 ---
 
@@ -130,9 +132,9 @@ _25-09-2018 (08:00/11h00 - G.2.09)_
 
 * 4 formas de chamar uma função:
   1. Como uma função -- this igual a undefined
-  1. Como um método -- this igual ao target e.g. `target.methodName()`
-  1. Como construtor -- this igual ao objecto criado e.g. `new funcName()`
-  1. com apply() ou call()
+  2. Como um método -- this igual ao target e.g. `target.methodName()`
+  3. Como construtor -- this igual ao objecto criado e.g. `new funcName()`
+  4. com apply() ou call()
 
 * Função Construtora - Chamada realizada com o operador prefixo `new`
      * O operador `new` altera o significado do `this` que refere o objecto criado;
@@ -534,6 +536,20 @@ _30-10-2018 (08:00/11h00 - LH3)_
 
 ---
 **Recursos**
+
 * [Trabalho prático - Parte 1](Trabalhos#parte1)
- 
+
 ---
+
+## <a name="aula-16">Aula 16 - Aula prática: Trabalho - Parte 1</a>
+_06-11-2018 (08:00/11h00 - LH3)_
+
+* Aula prática de apoio à realização da 1ª parte do trabalho prático
+
+---
+**Recursos**
+
+* [Trabalho prático - Parte 1](Trabalhos#parte1)
+
+---
+
