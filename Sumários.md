@@ -16,6 +16,7 @@
 * [Aula 14 (25-10-2018) - Aula prática - Laboratório 1](#aula-14)
 * [Aula 15 (30-10-2018) - Aula prática: Trabalho - Parte 1](#aula-15)
 * [Aula 16 (06-11-2018) - Aula prática: Trabalho - Parte 1](#aula-16)
+* [Aula 17 (08-11-2018) - Aula prática: Trabalho - Parte 1](#aula-17)
 
 ---
 
@@ -553,3 +554,12 @@ _06-11-2018 (08:00/11h00 - LH3)_
 
 ---
 
+## <a name="aula-17">Aula 17 - Aula prática: Trabalho - Parte 1</a>
+_08-11-2018 (11:00/12h30 - G.2.08)_
+
+* Aula prática de apoio à realização da 1ª parte do trabalho prático
+
+---
+**Recursos**
+
+* [Trabalho prático - Parte 1](Trabalhos#parte1)
