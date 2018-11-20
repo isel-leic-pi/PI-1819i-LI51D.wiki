@@ -33,7 +33,6 @@ parallel(tasks,(err, results) => {
     // the second function had a shorter timeout.
 })
 ```
-
-    2. Implementar testes unitários que simulem situações de sucesso e erro, utilizando a API desenvolvida no trabalho.
-   
-3. Utilizar esta função na implementação do 1º trabalho prático
+*
+    1. Implementar testes unitários que simulem situações de sucesso e erro, utilizando a API desenvolvida no trabalho.
+1. Utilizar esta função na implementação do 1º trabalho prático

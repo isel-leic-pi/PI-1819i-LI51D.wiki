@@ -17,7 +17,8 @@
 * [Aula 15 (30-10-2018) - Aula prática: Trabalho - Parte 1](#aula-15)
 * [Aula 16 (06-11-2018) - Aula prática: Trabalho - Parte 1](#aula-16)
 * [Aula 17 (08-11-2018) - Aula prática: Trabalho - Parte 1](#aula-17)
-* [Aula 18 (12-11-2018) - TPC5. Aula prática: Trabalho - Parte 1](#aula-18)
+* [Aula 18 (13-11-2018) - TPC5. Aula prática: Trabalho - Parte 1](#aula-18)
+* [Aula 19 (15-11-2018) - Aula prática: Trabalho - Parte 1](#aula-19)
 
 ---
 
@@ -579,3 +580,13 @@ _13-11-2018 (08:00/11h00 - LH3)_
 * [Trabalho prático - Parte 1](Trabalhos#parte1)
 * [TPC 5](TPC#tpc-05)
 
+---
+## <a name="aula-19">Aula 19 - Aula prática: Trabalho - Parte 1</a>
+_15-11-2018 (11:00/12h30 - G.2.08)_
+
+* Aula prática de apoio à realização da 1ª parte do trabalho prático
+
+---
+**Recursos**
+
+* [Trabalho prático - Parte 1](Trabalhos#parte1)
