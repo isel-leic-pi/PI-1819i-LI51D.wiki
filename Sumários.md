@@ -20,7 +20,7 @@
 * [Aula 18 (13-11-2018) - TPC5. Aula prática: Trabalho - Parte 1](#aula-18)
 * [Aula 19 (15-11-2018) - Aula prática: Trabalho - Parte 1](#aula-19)
 * [Aula 20 (20-11-2018) - Módulo Express](#aula-20)
-
+* [Aula 21 (20-11-2018) - Cookies HTTP](#aula-21)
 
 ---
 
@@ -601,6 +601,7 @@ _20-11-2018 (08:00/11h00 - LH3)_
 * Módulo Express:
   * _Middlewares_
     * São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    * função com o descritor `(req, resp, next) => void`
     * Podem realizar as seguintes tarefas:
       * Executar código 
       * Alterar os objetos `Request` e `Response`
@@ -624,9 +625,9 @@ _20-11-2018 (08:00/11h00 - LH3)_
   * Acesso ao corpo do pedido HTTP `req.body`
     * É necessário um _middleware_ para cada `content-type`
     * Utilização do _middleware built-in_ `express.json()`
-  
+
 * Implementação da aplicação de gestão de tarefas utilizando o módulo express.
-* Impºlementação de um middleware que mede e mostra na consola o tempo que demora o processamento de cada pedido HTTP, utilizando duas estratégias:
+* Implementação de um middleware que mede e mostra na consola o tempo que demora o processamento de cada pedido HTTP, utilizando duas estratégias:
   * Substituição do método `end` do objeto `Response`
   * Registo no evento `finsh` do objeto `Response`
 
@@ -637,4 +638,39 @@ _20-11-2018 (08:00/11h00 - LH3)_
 * [Módulo Express](http://expressjs.com/)
   * [_Middlewares_](http://expressjs.com/en/guide/writing-middleware.html)
   * [Routing_](http://expressjs.com/en/guide/routing.html)
+* [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  * Capítulo 7 - Developing RESTful Web Services
+    * Advantages of Express
+    * Serving APIs with Express
 
+---
+
+## <a name="aula-21">Aula 21 - _Cookies_ HTTP</a>
+_22-11-2018 (11:00/12h30 - G.2.08)_
+
+* Utilização do Middleware morgan para logging  
+
+* Introdução à manutenção de estado no cliente (browser) através de _Cookies_ HTTP
+  * Mecanismo do protocolo HTTP para que as aplicações possam manter estado do cliente, armazenando informação no cliente na forma de pares nome=valor.
+  > It remembers stateful information for the stateless HTTP protocol.
+  * Criação do _Cookie_: _Header_ `Set-Cookie` na resposta HTTP
+  * Envio de Cookies: _Header_ `Cookie` no pedido HTTP
+  * Parametrização de _cookies_ com: `expires`, `domain` e `path`
+
+* Utilização de _cookies_ com o módulo Express  
+  * Módulo node.js `cookie-parser`
+  * Exempos de utilização:
+    * Leitura: req.cookies
+    * Escrita: resp.cookie(nome, valor)
+
+* Aplicação de gestão de tarefas "lembra-se" da última tarefa a que o utilizador acedeu.
+  
+---
+**Recursos**
+
+* [Cookies](https://devdocs.io/http/cookies)
+* [Módulo `cookie-parser`](http://expressjs.com/en/resources/middleware/cookie-parser.html)
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/6a9e654f165ee46bf1ee97fc3fff9b8f0c1bd092)
+* [Módulo Morgan](https://github.com/expressjs/morgan)
+
+  
