@@ -19,6 +19,8 @@
 * [Aula 17 (08-11-2018) - Aula prática: Trabalho - Parte 1](#aula-17)
 * [Aula 18 (13-11-2018) - TPC5. Aula prática: Trabalho - Parte 1](#aula-18)
 * [Aula 19 (15-11-2018) - Aula prática: Trabalho - Parte 1](#aula-19)
+* [Aula 20 (20-11-2018) - Módulo Express](#aula-20)
+
 
 ---
 
@@ -590,3 +592,49 @@ _15-11-2018 (11:00/12h30 - G.2.08)_
 **Recursos**
 
 * [Trabalho prático - Parte 1](Trabalhos#parte1)
+
+ ---
+
+## <a name="aula-20">Aula 20 - Módulo Express</a>
+_20-11-2018 (08:00/11h00 - LH3)_
+
+* Módulo Express:
+  * _Middlewares_
+    * São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    * Podem realizar as seguintes tarefas:
+      * Executar código 
+      * Alterar os objetos `Request` e `Response`
+      * Terminar o pedido (enviando a resposta)
+      * Invocar o _middleware_ seguinte
+    * _Built-in middlewares_
+      * `express.static` - serve conteúdos estático 
+      * `express.json` - _parsing_ de _payloads_ JSON
+      * `express.urlencoded` - _parsing_ de _URL-encoded payloads_
+
+  * _Routing_
+    * Determina como a aplicação responde a um pedido para um _endpoint_
+    * Registo de rotas/_endpoints_
+      * Método HTTP
+      * _path_
+      * _handler_ - função que é invocada quando há um pedido para a rota registada
+  * Passagem de parâmetros/dados por:
+    * _route parameters_
+    * query-string
+    * corpo do pedido
+  * Acesso ao corpo do pedido HTTP `req.body`
+    * É necessário um _middleware_ para cada `content-type`
+    * Utilização do _middleware built-in_ `express.json()`
+  
+* Implementação da aplicação de gestão de tarefas utilizando o módulo express.
+* Impºlementação de um middleware que mede e mostra na consola o tempo que demora o processamento de cada pedido HTTP, utilizando duas estratégias:
+  * Substituição do método `end` do objeto `Response`
+  * Registo no evento `finsh` do objeto `Response`
+
+---
+**Recursos**
+
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/6a9e654f165ee46bf1ee97fc3fff9b8f0c1bd092)
+* [Módulo Express](http://expressjs.com/)
+  * [_Middlewares_](http://expressjs.com/en/guide/writing-middleware.html)
+  * [Routing_](http://expressjs.com/en/guide/routing.html)
+
