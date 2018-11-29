@@ -3,7 +3,8 @@
 1. [Trabalho - Parte 1 (27/10/2018)](#noticia-01)
 1. [Criação de grupos no Moodle e no Github (27/10/2018)](#noticia-02)
 1. [Criação repositórios no Github (31/10/2018)](#noticia-03)
-2. [Alterações ao enunciado da Parte 1 do trabalho prático (06/11/2018)](#noticia-04)
+1. [Alterações ao enunciado da Parte 1 do trabalho prático (06/11/2018)](#noticia-04)
+1. [Trabalho - Partes 2 e 3 (29/11/2018)](#noticia-05)
 
 ---
 
@@ -11,7 +12,7 @@
 
 <small>_27/10/2018_</small>
 
-Já está dispinível o [enunciado da parte 1 do trabalho prático](Trabalhos#parte1).
+Já está dispinível o [enunciado da parte 1 do trabalho prático](Trabalhos#parte-1).
 
 ---
 
@@ -40,3 +41,11 @@ Os alunos devem confirmar que receberam um mail (na _mailbox_ do _mail_ configur
 
 E enunciado da [parte 1](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1
 ) do trabalho prático teve [alteraçoes](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1/_compare/0900100eab410414f926c9cbe2ac9745e517f546) aos seus requisitos.
+
+---
+
+## <a name="noticia-05">Trabalho - Partes 2 e 3</a>
+
+<small>_29/11/2018_</small>
+
+Já está dispinível o das [parte 2](PI-1819-1-Trab-P2&3#parte-2) e [parte 3](PI-1819-1-Trab-P2&3#parte-3) do trabalho prático.

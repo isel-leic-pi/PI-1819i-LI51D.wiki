@@ -27,7 +27,7 @@ Resumo dos artefactos a submeter na entrega:
 * Wiki com a documentação da API da aplicação FOCA
 * Projecto Postman de validação da API da aplicação FOCA
 
-**Data limite de entrega: 18/11/2018-23h59**.
+**Data limite de entrega da 1ª parte: 18/11/2018-23h59**.
 
 # Requisitos Funcionais
 
