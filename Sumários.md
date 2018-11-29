@@ -20,7 +20,8 @@
 * [Aula 18 (13-11-2018) - TPC5. Aula prática: Trabalho - Parte 1](#aula-18)
 * [Aula 19 (15-11-2018) - Aula prática: Trabalho - Parte 1](#aula-19)
 * [Aula 20 (20-11-2018) - Módulo Express](#aula-20)
-* [Aula 21 (20-11-2018) - Cookies HTTP](#aula-21)
+* [Aula 21 (22-11-2018) - Cookies HTTP](#aula-21)
+* [Aula 22 (27-11-2018) - Promises e `async` / `await`](#aula-22)
 
 ---
 
@@ -673,4 +674,37 @@ _22-11-2018 (11:00/12h30 - G.2.08)_
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/6a9e654f165ee46bf1ee97fc3fff9b8f0c1bd092)
 * [Módulo Morgan](https://github.com/expressjs/morgan)
 
-  
+---
+
+## <a name="aula-22">Aula 22 - Promises e `async` / `await`</a>
+_20-11-2018 (08:00/11h00 - LH3)_
+
+* Execução de uma função termina com: conclusão (_sucesso_) `^` excepção (_falha_);
+* Modelos assíncronos: 
+  1. _callback_ `(err, data) => {...}` -- `err` e `data` traduzem os 2 casos de _sucesso_ ou _falha_.
+  2. `EventEmitters` usam dois eventos distintos `.on('error')` e `.on('data')`.
+  3. `Promise` é um objecto que encapsula os dois possíveis resultados: _sucesso_ ou _falha_
+  4. `async` / `await` -- semelhante ao idioma síncrono.
+* Uma `Promise` pode:
+  * ser concluída com sucesso (`resolved`) ou falha (`rejected`)
+  * adicionar um callback a cada caso através de `.then()` ou `.catch()`
+  * ter um dos 3 estados: `pending`, `resolved`, ou  `rejected`
+* Exemplo `delay(timeout, success)`
+* `then()` como um `map()` ou `flatMap()`
+* `Promise.all()` substituição do `parallel()`
+* Transformar a API do serviço `bundle` de _callback_ para `Promise`
+
+* `async` / `await` -- construção da linguagem que permite ter uma chamada assíncrona, escrita num idioma semelhante ao síncrono.
+  * O código que fica a seguir a um `await` é executado na dontiuação da Promisse
+  * `await`só pode ser chamado em funções `async`
+
+---
+
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/e03c92bad43a6f3dd9b83b2a04987372699bc707)
+* [Promise](https://devdocs.io/javascript-promise/)
+* [Node.js 8 the right way (2nd Edition)](https://pragprog.com/book/jwnode2/node-js-8-the-right-way)
+  * Capítulo 7 - 
+    * Simplifying Code Flows with Promises
+    * Emulating Synchronous Style with async and await
+
+
