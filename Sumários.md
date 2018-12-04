@@ -22,6 +22,7 @@
 * [Aula 20 (20-11-2018) - Módulo Express](#aula-20)
 * [Aula 21 (22-11-2018) - Cookies HTTP](#aula-21)
 * [Aula 22 (27-11-2018) - Promises e `async` / `await`](#aula-22)
+* [Aula 23 (29-11-2018) - Utilização de `async` / `await` e módulo node-fetch na aplicação de gestão de tarefas](#aula-23)
 
 ---
 
@@ -677,7 +678,7 @@ _22-11-2018 (11:00/12h30 - G.2.08)_
 ---
 
 ## <a name="aula-22">Aula 22 - Promises e `async` / `await`</a>
-_20-11-2018 (08:00/11h00 - LH3)_
+_27-11-2018 (08:00/11h00 - LH3)_
 
 * Execução de uma função termina com: conclusão (_sucesso_) `^` excepção (_falha_);
 * Modelos assíncronos: 
@@ -707,4 +708,20 @@ _20-11-2018 (08:00/11h00 - LH3)_
     * Simplifying Code Flows with Promises
     * Emulating Synchronous Style with async and await
 
+---
 
+## <a name="aula-23">Aula 23 - Utilização de `async` / `await` e módulo node-fetch na aplicação de gestão de tarefas</a>
+_29-11-2018 (11:00/12h30 - G.2.08)_
+
+* Aplicação de gestão de tarefas reimplementade de modo a usar
+  * Modelo assincrono através das construções `async` / `await`
+  * Utilização do módulo `node-fetch` para realizar pedidos HTTP.
+
+* _Midleware_ `express.static` para servir conteúdos estáticos. 
+  
+---
+**Recursos**
+
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/50f76f10173659a2a2abb3b7f486f50f59e3a71c)
+* [Módulo node-fetch](https://www.npmjs.com/package/node-fetch)
+* [Midleware express.static](https://expressjs.com/en/4x/api.html#express.static)
