@@ -1,10 +1,11 @@
 # Notícias da turma LI51D de PI
 
-1. [Trabalho - Parte 1 (27/10/2018)](#noticia-01)
-1. [Criação de grupos no Moodle e no Github (27/10/2018)](#noticia-02)
-1. [Criação repositórios no Github (31/10/2018)](#noticia-03)
-1. [Alterações ao enunciado da Parte 1 do trabalho prático (06/11/2018)](#noticia-04)
-1. [Trabalho - Partes 2 e 3 (29/11/2018)](#noticia-05)
+1. <small>_(27/10/2018)_</small> - [Trabalho - Parte 1](#noticia-01)
+1. <small>_(27/10/2018)_</small> - [Criação de grupos no Moodle e no Github](#noticia-02)
+1. <small>_(31/10/2018)_</small> [Criação repositórios no Github](#noticia-03)
+1. <small>_(06/11/2018)_</small> - [Alterações ao enunciado da Parte 1 do trabalho prático ](#noticia-04)
+1. <small>_(29/11/2018)_</small> [Trabalho - Partes 2 e 3 ](#noticia-05)
+1. <small>_(05/12/2018)_</small> - [Trabalho - Parte 2 - data limite alterada](#noticia-06)
 
 ---
 
@@ -49,3 +50,11 @@ E enunciado da [parte 1](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-
 <small>_29/11/2018_</small>
 
 Já está dispinível o das [parte 2](PI-1819-1-Trab-P2&3#parte-2) e [parte 3](PI-1819-1-Trab-P2&3#parte-3) do trabalho prático.
+
+---
+
+## <a name="noticia-06">Trabalho - Parte 2 - data limite alterada</a>
+
+<small>_05/12/2018_</small>
+
+A data limite da para entrega da [parte 2](PI-1819-1-Trab-P2&3#parte-2) do trabalho prático foi alrerada para 11/12/2018.

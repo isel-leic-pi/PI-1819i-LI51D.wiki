@@ -8,7 +8,7 @@
 
 ### [Parte 2](PI-1819-1-Trab-P2&3#parte-2)
 
-* **Data limite de entrega da 2ª parte**: 09/12/2018 - 23h59m
+* **Data limite de entrega da 2ª parte**: 11/12/2018 - 23h59m
 * **Forma de entrega**: Criação de Tag <u>**Parte2**</u> no repositório do grupo.
 
 ---
