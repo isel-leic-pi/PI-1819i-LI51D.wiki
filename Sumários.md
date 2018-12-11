@@ -23,6 +23,7 @@
 * [Aula 21 (22-11-2018) - Cookies HTTP](#aula-21)
 * [Aula 22 (27-11-2018) - Promises e `async` / `await`](#aula-22)
 * [Aula 23 (29-11-2018) - Utilização de `async` / `await` e módulo node-fetch na aplicação de gestão de tarefas](#aula-23)
+* [Aula 24 (04-12-2018) - HTML e CSS](#aula-24)
 
 ---
 
@@ -725,3 +726,47 @@ _29-11-2018 (11:00/12h30 - G.2.08)_
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/50f76f10173659a2a2abb3b7f486f50f59e3a71c)
 * [Módulo node-fetch](https://www.npmjs.com/package/node-fetch)
 * [Midleware express.static](https://expressjs.com/en/4x/api.html#express.static)
+
+---
+
+## <a name="aula-24">Aula 24 - HTML e CSS</a>
+_04-12-2018 (08:00/11h00 - LH3)_
+
+* _Hypertext Markup Language (HTML)_
+  * Define a estrutura e sgnigicado (semântica) dos documentos
+  * Elementos, marcas (_Tags_) e Atributos
+  * Nós de texto
+  * Estrutura obrigatória de um Documento HTML:
+    * `<!DOCTYPE html>`
+    * `<html>`
+    * `<body>`
+    * `<head>`
+    * `<meta charset="utf-8">`
+  * _self-closing elements_: `<img>`, `<br>`, `<hr>`, etc
+  * Elementos para organização semântica: `<caption>`, `<thead>`, `<nav>`, etc
+
+___
+
+* _Cascading Style Sheets (CSS)_
+  * Linguagem de apresentação para definir a aparência do conteúdo
+  * CSS: _Selector_, _Properties_ e _Values_
+  * Sintaxe: `selector{propriedade:valor; ...}`
+  * Seletores simples:
+    * Tipo (elemento): `p`
+    * Classe: `.someClass`
+    * Id: `#someId`
+    * Atributos: `[attr] [attr=value] [attr~=value] [attr|=value] [attr^=value] [attr$=value] [attr*=value]`
+  * Seletores Combinados
+    * Descendentes: `p span`
+    * Filhos: `p > span`
+  * Pseudo-classes
+    * `selector:pseudo-class`: `tr:nth-child(odd)` e `tr:nth-child(even)`
+
+**Recursos**
+
+* [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+  * Capítulos 1, 2, 3 e 4
+* [CSS Selectors](https://devdocs.io/css/css_selectors)
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/9a6c53befcb33c9afb3a053064d005946e0f0ffb)
+
+---
