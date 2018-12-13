@@ -24,6 +24,7 @@
 * [Aula 22 (27-11-2018) - Promises e `async` / `await`](#aula-22)
 * [Aula 23 (29-11-2018) - Utilização de `async` / `await` e módulo node-fetch na aplicação de gestão de tarefas](#aula-23)
 * [Aula 24 (04-12-2018) - HTML e CSS](#aula-24)
+* [Aula 25 (06-12-2018) - Aula 25 - JavaScript de cliente. Modelo de objetos criado pelo _browser_](#aula-25)
 
 ---
 
@@ -765,8 +766,32 @@ ___
 **Recursos**
 
 * [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
-  * Capítulos 1, 2, 3 e 4
+  * Capítulos 1, 2, 3 e 4˛
 * [CSS Selectors](https://devdocs.io/css/css_selectors)
 * [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/9a6c53befcb33c9afb3a053064d005946e0f0ffb)
 
 ---
+
+## <a name="aula-25">Aula 25 - JavaScript de cliente. Modelo de objetos criado pelo _browser_</a>
+_06-12-2018 (11:00/12h30 - G.2.08)_
+
+* Document Object Model (DOM)
+  * Define a estrutura lógica, forma de acesso e manipulação de documentos.
+  * Obter elementos. `document`: 
+    * `document::getElementById()` e `document::querySelector()`
+  * `document.body`
+  * Propriedade DOM de manipulação de elementos: 
+    * `innerHtml` -- `String` com conteudo HTML dos elementos descendentes
+    * `innerText` -- `String` com apenas com o texto (sem HTML) dos elementos descendentes
+  * Registo em eventos: `node.["on" + type] = callback`
+    * `onclck` - ocorre quando o utilizador clica na zona retangular que o nó ocupa
+    * `onload` - ocorre quando o nó e todos os recursos dependentes são  'carregados' pelo _browser_
+    * `window.onload` - ocorre quando toda a página é carregada (documento + recursos referênciados)
+
+**Recursos**
+
+* [Document Object Model: Introduction](https://devdocs.io/dom/document_object_model/introduction)
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/1b35d8cf822e02c206baab9e27a6bcafa39baa4c)
+
+---
+
