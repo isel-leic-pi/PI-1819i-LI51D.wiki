@@ -1,11 +1,12 @@
 # Notícias da turma LI51D de PI
 
 1. <small>_(27/10/2018)_</small> - [Trabalho - Parte 1](#noticia-01)
-1. <small>_(27/10/2018)_</small> - [Criação de grupos no Moodle e no Github](#noticia-02)
-1. <small>_(31/10/2018)_</small> [Criação repositórios no Github](#noticia-03)
-1. <small>_(06/11/2018)_</small> - [Alterações ao enunciado da Parte 1 do trabalho prático ](#noticia-04)
-1. <small>_(29/11/2018)_</small> [Trabalho - Partes 2 e 3 ](#noticia-05)
-1. <small>_(05/12/2018)_</small> - [Trabalho - Parte 2 - data limite alterada](#noticia-06)
+2. <small>_(27/10/2018)_</small> - [Criação de grupos no Moodle e no Github](#noticia-02)
+3. <small>_(31/10/2018)_</small> [Criação repositórios no Github](#noticia-03)
+4. <small>_(06/11/2018)_</small> - [Alterações ao enunciado da Parte 1 do trabalho prático](#noticia-04)
+5. <small>_(29/11/2018)_</small> [Trabalho - Partes 2 e 3](#noticia-05)
+6. <small>_(05/12/2018)_</small> - [Trabalho - Parte 2 - data limite alterada](#noticia-06)
+7. <small>_(05/01/2018)_</small> - [Exame de Época Especial](#noticia-07)
 
 ---
 
@@ -18,6 +19,7 @@ Já está dispinível o [enunciado da parte 1 do trabalho prático](Trabalhos#pa
 ---
 
 ## <a name="noticia-02">Criação de grupos no Moodle e no Github</a>
+
 <small>_27/10/2018_</small>
 <small>updated _29/10/2018_</small>
 
@@ -29,6 +31,7 @@ Para a criação dos grupos e dos respetivos repositórios no Github:
 ---
 
 ## <a name="noticia-03">Criação repositórios no Github</a>
+
 <small>_31/10/2018_</small>
 
 Já foram criados os repositórios no Github para todos os grupos com mais que um membro, que colocaram os users dos seus membros na [página de _Wiki_ no Moodle](https://1819.moodle.isel.pt/mod/wiki/view.php?id=68942). 
@@ -38,6 +41,7 @@ Os alunos devem confirmar que receberam um mail (na _mailbox_ do _mail_ configur
 ---
 
 ## <a name="noticia-04">Alterações ao enunciado da Parte 1 do trabalho prático</a>
+
 <small>_06/11/2018_</small>
 
 E enunciado da [parte 1](https://github.com/isel-leic-pi/PI-1819i-LI51D/wiki/PI-1819-1-Trab-P1
@@ -58,3 +62,11 @@ Já está dispinível o das [parte 2](PI-1819-1-Trab-P2&3#parte-2) e [parte 3](P
 <small>_05/12/2018_</small>
 
 A data limite da para entrega da [parte 2](PI-1819-1-Trab-P2&3#parte-2) do trabalho prático foi alrerada para 11/12/2018.
+
+---
+
+## <a name="noticia-07">Exame de Época Especial</a>
+
+<small>_05/01/2019_</small>
+
+Já estão disponíveis as [regras de avaliação](Avaliação#EE) e o [enunciado da componente porática](PI-1819-1-Trab-EE) do exame de época especial.

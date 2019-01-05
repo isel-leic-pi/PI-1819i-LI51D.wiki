@@ -24,8 +24,7 @@
 
 ## Época especial
 
-### [Enunciado da componente prática](PI-1820-1-Trab-EE)
+### [Enunciado da componente prática](PI-1819-1-Trab-EE)
 
 * **Data limite de entrega da 3ª parte:** 17/02/2019-23h59
 * **Forma de entrega**: Criação de Tag <u>**TrabEE**</u> no repositório individial do aluno na organização `isel-leic-pi`.
-
