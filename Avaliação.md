@@ -22,10 +22,10 @@ Detalhe de cada componente da avaliação:
 
 * Nota do testes tem que ser igual ou superior a 9,5 valores.
 
-## Época especial
+## <a name="EE">Época especial</a>
 
 A avaliação no exame de época especial de PI tem regras semelhantes às da época normal.
 
 A componente teórica [T] consiste num teste escrito realizado na data da época especial de exames.
 
-A componetne prática [P] é realizada individualmente. Tem um enunciado autónomo e deve ser entregue antes da realização da componente teórica, na data definida no respetivo enunciado.
+A componetne prática [P] é realizada individualmente. Tem um [enunciado autónomo](PI-1819-1-Trab-EE) e deve ser entregue antes da realização da componente teórica, na data definida no respetivo enunciado.

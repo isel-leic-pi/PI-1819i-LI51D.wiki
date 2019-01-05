@@ -17,6 +17,3 @@
 * Moodle (o acesso a estas páginas requer autenticação com a conta do ISEL)
   * [Página da Unidade curricilar de PI](https://1819.moodle.isel.pt/course/view.php?id=3844)
   * [Página da turma LI51D](https://1819.moodle.isel.pt/course/view.php?id=3841)
-
-
-
