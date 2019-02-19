@@ -16,12 +16,13 @@
   * Node.js the Right Way: Practical, 
   * Server-Side JavaScript That Scales - Livro
 * A arquitectura da Web, HTTP
-  * Architecture of the World Wide Web, Volume One.
+  * [Architecture of the World Wide Web, Volume One](https://www.w3.org/TR/webarch/)
   * Hypertext Transfer Protocol -- HTTP/1.1, RFC 2616.
   * URL - Uniform Resource Locator 
   * Apontamentos da aula.
 * HTML e CSS
-  * Learn to Code HTML & CSS
+  * [Learn to Code HTML & CSS](https://learn.shayhowe.com/html-css/)
+  * [Learn to Code Advanced HTML & CSS](https://learn.shayhowe.com/advanced-html-css/)
   *Apontamentos da aula.
 * Documentação geral
   * [Devdocs.io](http://devdocs.io/)

@@ -7,6 +7,7 @@
 5. <small>_(29/11/2018)_</small> [Trabalho - Partes 2 e 3](#noticia-05)
 6. <small>_(05/12/2018)_</small> - [Trabalho - Parte 2 - data limite alterada](#noticia-06)
 7. <small>_(05/01/2018)_</small> - [Exame de Época Especial](#noticia-07)
+7. <small>_(19/02/2012)_</small> - [Notas finais da turma LI51D](#noticia-08)
 
 ---
 
@@ -70,3 +71,11 @@ A data limite da para entrega da [parte 2](PI-1819-1-Trab-P2&3#parte-2) do traba
 <small>_05/01/2019_</small>
 
 Já estão disponíveis as [regras de avaliação](Avaliação#EE) e o [enunciado da componente porática](PI-1819-1-Trab-EE) do exame de época especial.
+
+---
+
+## <a name="noticia-08">Notas finais da turma LI51D</a>
+
+<small>_19/02/2019_</small>
+
+Publicadas as notas finais da turma [LI51D](https://1819.moodle.isel.pt/mod/resource/view.php?id=76882&forceview=1).

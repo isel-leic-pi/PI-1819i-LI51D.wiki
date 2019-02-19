@@ -24,7 +24,8 @@
 * [Aula 22 (27-11-2018) - Promises e `async` / `await`](#aula-22)
 * [Aula 23 (29-11-2018) - Utilização de `async` / `await` e módulo node-fetch na aplicação de gestão de tarefas](#aula-23)
 * [Aula 24 (04-12-2018) - HTML e CSS](#aula-24)
-* [Aula 25 (06-12-2018) - Aula 25 - JavaScript de cliente. Modelo de objetos criado pelo _browser_](#aula-25)
+* [Aula 25 (06-12-2018) - JavaScript de cliente. Modelo de objetos criado pelo _browser_](#aula-25)
+* [Aula 26 (11-12-2018) - Aula 25 - JavaScript de cliente. Modelo de objetos criado pelo _browser_](#aula-25)
 
 ---
 
@@ -795,3 +796,62 @@ _06-12-2018 (11:00/12h30 - G.2.08)_
 
 ---
 
+## <a name="aula-26">Aula 26 - </a>
+_11-12-2018 (08:00/11h00 - LH3)_
+
+* Eventos DOM
+  * `Event` – _EventHandler_ and _EventListener_
+
+```javascript
+    interface EventTarget: Node { 
+         void  addEventListener(String type, EventListener listener, bool Capture/Buble);
+    }
+```
+
+* Fases de propagação do evento: 
+  * 1º fase de captura: percorre a árvore desde a raiz até ao nó destinatário
+  * 2ª fase bubble: o inverso.
+* * `node.["on" + type] = callback` - regista evento no destinatátio
+* `Event.preventDefault()` - cancela a captura;
+* `Event.stopPropagation()` - cancela a propagação bubble;
+
+* CSS
+  * _inline_, _internal_ e _external_ styles.
+  * Default styles. CSS resets e.g. Eric Meyer's reset
+
+* _front-end_ -- conjunto de recursos HTML, CSS e JavaScript, processados pelo browser que produzem a UI.
+
+* Distinção entre rotas: 
+  * RESTFul -- respostas com _payload_ em JSON e.g. `/api/tasks`
+  * Servem recursos estáticos e.g. `/public`
+* `AJAX` -- _Asynchronous JavaScript And XML_
+* `XMLHttpRequest` -- suporte do browser para AJAX. 
+* `fetch()` alternativa com API baseada em `Promise`
+* `fetch()` utilização em `tasksSearch.js` para pedido à rota `/api/tasks/search`
+
+**Recursos**
+
+* [DOM Events](https://devdocs.io/dom/document_object_model/events)
+* [Handlebars]
+* [Código da aula](https://github.com/isel-leic-pi/PI-1819i-LI51D/commit/9a6c53befcb33c9afb3a053064d005946e0f0ffb)
+
+---
+
+## <a name="aula-27">Aula 27 - webpack</a>
+_06-12-2018 (11:00/12h30 - G.2.08)_
+
+* Webpack -- _bundle your assets_
+* _Combines **assets** into a single javascript file - **bundle.js**_ 
+* Vantagens: 
+  * Reutilização de módulos node.js entre cliente (font-end) e servidor(back-end)
+  * _Transpiling_ para versões anteriores JS
+  * Reduzir o número de pedidos HTTP
+* `webpack.config.js`: `module.exports = { entry: './src/index.js' };`
+* `webpack.config.js` `--->` `entry`  `--->` _root file_
+* `webpack.config.js`: `output`, `loaders`, `plugins`
+   * **loader** -- resolve o `require` no _front-end_
+      * Exemplo: `style-loader` e `css-loader`
+   * Modelo de **plug-ins**. Exemplo: `html-webpack-plugin`
+      * `html-webpack-plugin` -- `plugins: [new HtmlWebpackPlugin()]`
+* `html-loader` -- resolução de fontes imagens. 
+* `devtool: 'source-map'`
